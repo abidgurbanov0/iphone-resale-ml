@@ -1,0 +1,1201 @@
+model,storage_gb,age_months,battery_health_pct,condition,has_original_box,screen_cracked,unlocked,num_previous_owners,price_usd,price_bracket
+iPhone 14,512,18,87,Fair,1,1,0,1,648.05,Premium
+iPhone 15,512,25,87,Fair,1,0,1,1,1220.6,Flagship
+iPhone 13,128,1,99,Good,1,0,1,3,850.73,Flagship
+iPhone 15,128,2,99,Like New,0,0,1,1,1553.17,Flagship
+iPhone 14,64,9,96,Like New,1,0,1,1,1131.92,Flagship
+iPhone 15,512,20,82,Like New,0,0,1,1,1665.06,Flagship
+iPhone 15,128,4,96,Good,1,0,1,2,1149.58,Flagship
+iPhone 11,256,3,98,Excellent,0,0,0,1,735.46,Premium
+iPhone 11,512,26,83,Fair,1,0,1,1,617.01,Premium
+iPhone 13,128,1,99,Excellent,0,0,1,1,957.11,Flagship
+iPhone 12,128,3,97,Good,0,0,1,1,766.01,Premium
+iPhone 15,64,1,99,Fair,0,0,1,2,921.45,Flagship
+iPhone 14,128,30,83,Fair,1,0,1,1,681.5,Premium
+iPhone 15,256,1,99,Good,1,0,1,2,1404.33,Flagship
+iPhone 11,128,1,99,Good,0,0,1,3,580.21,Mid-range
+iPhone 12,128,1,99,Like New,1,0,1,3,910.56,Flagship
+iPhone 14,64,6,96,Excellent,0,0,1,2,988.07,Flagship
+iPhone 11,64,2,99,Excellent,0,1,1,1,423.99,Mid-range
+iPhone 14,512,7,95,Excellent,0,0,1,1,1494.85,Flagship
+iPhone 14,64,56,65,Good,0,0,1,2,597.91,Mid-range
+iPhone 11,64,18,84,Like New,0,0,1,1,659.5,Premium
+iPhone 14,128,6,94,Like New,1,0,1,1,1334.67,Flagship
+iPhone 14,256,3,98,Excellent,0,0,1,1,1200.97,Flagship
+iPhone 13,128,4,97,Like New,0,0,1,1,1069.84,Flagship
+iPhone 11,64,17,90,Poor,0,0,0,3,311.76,Budget
+iPhone 13,256,42,76,Excellent,0,0,1,1,838.12,Premium
+iPhone 11,64,2,98,Like New,0,0,1,1,751.29,Premium
+iPhone 12,64,4,97,Excellent,1,0,1,1,793.13,Premium
+iPhone 12,256,34,77,Good,0,0,0,2,683.85,Premium
+iPhone 14,128,8,94,Good,1,0,0,2,870.59,Flagship
+iPhone 12,256,6,97,Good,0,0,1,1,813.67,Premium
+iPhone 14,128,16,92,Fair,0,0,1,1,754.33,Premium
+iPhone 12,64,1,99,Excellent,0,0,1,1,751.4,Premium
+iPhone 11,128,4,96,Excellent,0,0,1,1,681.51,Premium
+iPhone 15,64,5,97,Fair,1,0,1,1,970.41,Flagship
+iPhone 15,128,2,98,Good,0,0,1,1,1241.08,Flagship
+iPhone 12,128,10,92,Excellent,0,0,0,1,784.52,Premium
+iPhone 14,128,14,91,Good,0,0,0,2,795.83,Premium
+iPhone 15,64,6,97,Excellent,1,0,1,1,1238.09,Flagship
+iPhone 13,64,1,99,Excellent,0,0,0,1,769.38,Premium
+iPhone 11,128,12,90,Fair,1,0,0,1,454.74,Mid-range
+iPhone 15,256,3,98,Good,0,0,1,1,1310.91,Flagship
+iPhone 15,512,1,99,Like New,0,0,1,1,1990.86,Flagship
+iPhone 11,128,3,97,Excellent,1,0,0,3,601.49,Premium
+iPhone 13,256,6,97,Fair,0,0,1,1,821.55,Premium
+iPhone 12,128,31,85,Good,1,0,0,2,598.94,Mid-range
+iPhone 11,128,6,95,Good,1,0,1,1,640.34,Premium
+iPhone 15,64,8,96,Fair,1,0,0,1,909.8,Flagship
+iPhone 14,64,28,85,Like New,1,0,1,2,978.82,Flagship
+iPhone 13,512,4,97,Fair,1,0,1,3,958.02,Flagship
+iPhone 13,512,1,99,Like New,0,0,1,1,1379.75,Flagship
+iPhone 12,128,3,98,Good,1,0,1,1,793.87,Premium
+iPhone 15,128,2,98,Excellent,0,0,1,1,1445.65,Flagship
+iPhone 12,128,2,98,Excellent,0,0,1,1,845.37,Premium
+iPhone 13,256,25,84,Good,1,1,0,2,563.16,Mid-range
+iPhone 13,128,20,82,Excellent,1,0,1,3,840.87,Premium
+iPhone 11,128,13,92,Fair,0,0,0,1,475.03,Mid-range
+iPhone 14,128,29,82,Fair,1,0,1,1,701.89,Premium
+iPhone 14,512,13,90,Excellent,1,0,1,1,1547.38,Flagship
+iPhone 12,256,41,80,Like New,0,0,1,3,833.27,Premium
+iPhone 15,64,12,93,Good,0,0,1,1,992.25,Flagship
+iPhone 14,64,31,80,Excellent,1,0,1,1,851.74,Flagship
+iPhone 15,64,11,92,Good,0,0,1,1,977.52,Flagship
+iPhone 11,128,10,95,Good,1,0,1,1,682.02,Premium
+iPhone 12,256,10,92,Fair,1,0,1,2,726.2,Premium
+iPhone 14,64,8,94,Good,1,0,1,1,867.48,Flagship
+iPhone 12,128,3,98,Good,1,0,1,1,830.52,Premium
+iPhone 11,128,6,96,Like New,0,0,1,1,810.54,Premium
+iPhone 15,64,2,98,Fair,1,0,1,2,866.55,Flagship
+iPhone 13,64,16,85,Like New,0,0,1,3,805.43,Premium
+iPhone 13,256,17,88,Good,0,0,0,1,795.92,Premium
+iPhone 14,64,1,99,Good,0,0,1,1,844.99,Premium
+iPhone 12,128,11,92,Good,0,0,1,1,686.34,Premium
+iPhone 13,64,37,69,Like New,1,0,0,1,678.25,Premium
+iPhone 14,256,2,98,Good,1,0,0,1,1114.64,Flagship
+iPhone 14,64,12,91,Good,0,0,1,1,830.78,Premium
+iPhone 11,64,32,81,Good,0,0,1,2,471.56,Mid-range
+iPhone 12,64,22,84,Good,0,0,1,1,585.33,Mid-range
+iPhone 11,64,11,91,Like New,1,0,1,2,637.83,Premium
+iPhone 15,128,9,94,Excellent,1,0,1,1,1392.66,Flagship
+iPhone 14,64,33,77,Good,0,0,1,1,734.02,Premium
+iPhone 11,64,18,87,Fair,0,0,1,1,438.8,Mid-range
+iPhone 12,64,1,99,Excellent,0,0,1,1,744.43,Premium
+iPhone 11,64,5,97,Excellent,1,0,1,2,648.12,Premium
+iPhone 13,128,10,91,Good,1,0,1,1,843.75,Premium
+iPhone 13,64,12,94,Poor,1,0,1,1,479.06,Mid-range
+iPhone 11,64,45,78,Good,1,0,1,1,446.28,Mid-range
+iPhone 13,64,31,84,Fair,1,0,1,1,592.7,Mid-range
+iPhone 12,128,8,95,Excellent,1,0,0,2,769.14,Premium
+iPhone 12,256,10,91,Like New,0,0,1,1,992.8,Flagship
+iPhone 13,128,12,93,Excellent,0,0,0,2,871.09,Flagship
+iPhone 13,512,40,81,Good,1,0,1,1,1045.2,Flagship
+iPhone 15,256,14,89,Like New,0,0,0,1,1382.68,Flagship
+iPhone 14,128,7,95,Good,1,0,0,1,985.89,Flagship
+iPhone 13,256,22,86,Poor,1,0,1,1,564.56,Mid-range
+iPhone 13,128,1,99,Excellent,0,0,1,2,937.66,Flagship
+iPhone 12,128,14,88,Good,1,0,0,2,673.43,Premium
+iPhone 14,128,9,93,Excellent,0,0,1,1,1128.72,Flagship
+iPhone 11,64,12,93,Good,1,0,0,1,528.53,Mid-range
+iPhone 12,128,43,79,Good,1,0,1,2,659.12,Premium
+iPhone 13,128,5,96,Fair,1,0,1,1,721.48,Premium
+iPhone 13,256,22,83,Good,0,0,1,2,793.7,Premium
+iPhone 12,128,10,95,Like New,0,0,0,1,860.87,Flagship
+iPhone 11,512,14,89,Fair,0,1,1,3,399.55,Budget
+iPhone 12,64,1,99,Fair,1,0,0,1,523.03,Mid-range
+iPhone 13,64,24,89,Excellent,1,0,1,1,792.86,Premium
+iPhone 14,128,22,85,Excellent,0,0,1,2,939.52,Flagship
+iPhone 13,256,1,99,Good,0,0,0,1,955.67,Flagship
+iPhone 15,64,9,93,Good,1,0,1,1,1136.38,Flagship
+iPhone 11,64,6,96,Good,1,1,1,3,353.9,Budget
+iPhone 11,128,1,99,Excellent,1,0,0,2,681.38,Premium
+iPhone 15,512,19,91,Good,0,0,0,1,1309.92,Flagship
+iPhone 11,64,2,98,Good,1,0,0,2,573.92,Mid-range
+iPhone 15,64,10,93,Like New,0,0,1,1,1206.87,Flagship
+iPhone 14,128,1,99,Good,1,0,0,2,985.63,Flagship
+iPhone 11,128,1,99,Good,1,0,1,1,643.12,Premium
+iPhone 15,256,60,74,Like New,0,0,1,1,1298.4,Flagship
+iPhone 15,64,29,76,Excellent,0,0,0,2,935.04,Flagship
+iPhone 12,64,16,92,Like New,0,0,0,1,768.4,Premium
+iPhone 15,256,2,98,Excellent,0,1,1,1,1087.53,Flagship
+iPhone 11,64,6,97,Excellent,1,0,1,1,687.89,Premium
+iPhone 14,128,37,83,Like New,0,1,1,1,625.89,Premium
+iPhone 12,128,1,99,Like New,0,0,1,1,968.84,Flagship
+iPhone 14,64,1,99,Good,0,0,1,1,964.31,Flagship
+iPhone 11,64,26,82,Excellent,1,0,0,1,503.65,Mid-range
+iPhone 13,512,2,98,Like New,0,0,1,1,1528.2,Flagship
+iPhone 11,64,18,86,Good,0,0,1,1,513.85,Mid-range
+iPhone 14,64,28,77,Excellent,0,0,1,1,777.65,Premium
+iPhone 14,512,2,98,Poor,0,0,1,1,834.7,Premium
+iPhone 14,64,12,93,Excellent,1,0,1,1,978.34,Flagship
+iPhone 13,128,27,78,Poor,0,0,1,3,416.52,Mid-range
+iPhone 14,256,11,95,Good,0,0,1,1,1031.06,Flagship
+iPhone 12,512,3,97,Excellent,1,0,0,1,1179.41,Flagship
+iPhone 11,512,1,99,Excellent,0,0,0,1,929.83,Flagship
+iPhone 13,256,11,91,Good,0,0,0,1,805.95,Premium
+iPhone 14,64,28,85,Like New,1,0,0,1,930.5,Flagship
+iPhone 12,64,14,92,Good,0,0,1,1,639.49,Premium
+iPhone 11,256,2,98,Good,0,0,0,2,653.61,Premium
+iPhone 12,256,12,92,Excellent,0,0,0,1,833.65,Premium
+iPhone 13,64,6,96,Good,0,0,0,1,709.57,Premium
+iPhone 12,64,49,75,Like New,0,0,0,1,612.9,Premium
+iPhone 11,128,1,99,Good,1,0,1,1,678.59,Premium
+iPhone 14,512,8,95,Fair,1,0,1,2,1078.11,Flagship
+iPhone 14,128,41,78,Good,1,0,1,1,872.65,Flagship
+iPhone 14,128,27,81,Good,1,0,1,1,833.07,Premium
+iPhone 11,64,8,93,Good,0,1,1,3,355.11,Budget
+iPhone 13,64,5,95,Excellent,1,0,1,1,838.53,Premium
+iPhone 15,64,39,70,Fair,1,0,1,1,785.94,Premium
+iPhone 12,128,53,68,Poor,1,0,0,2,327.14,Budget
+iPhone 11,128,15,92,Excellent,1,0,1,1,740.96,Premium
+iPhone 11,256,60,65,Fair,1,0,1,2,460.19,Mid-range
+iPhone 13,256,20,84,Good,0,0,1,1,850.23,Flagship
+iPhone 14,128,11,93,Good,0,0,1,1,954.78,Flagship
+iPhone 12,256,9,93,Like New,0,0,0,1,917.15,Flagship
+iPhone 15,64,9,94,Good,0,0,1,2,1011.96,Flagship
+iPhone 15,256,3,97,Fair,0,0,1,1,1106.78,Flagship
+iPhone 14,128,37,75,Excellent,1,0,1,3,920.0,Flagship
+iPhone 13,64,27,78,Fair,1,0,1,2,537.91,Mid-range
+iPhone 11,128,10,95,Poor,0,0,1,2,389.54,Budget
+iPhone 12,128,33,74,Excellent,1,0,0,2,669.49,Premium
+iPhone 11,64,13,91,Excellent,1,0,0,1,545.0,Mid-range
+iPhone 15,128,13,91,Good,1,0,1,3,1068.23,Flagship
+iPhone 15,128,8,95,Excellent,1,0,0,1,1252.89,Flagship
+iPhone 15,64,1,99,Fair,1,0,1,1,959.32,Flagship
+iPhone 12,128,1,99,Good,0,0,1,1,740.51,Premium
+iPhone 12,512,15,89,Excellent,0,1,1,3,621.78,Premium
+iPhone 11,64,7,95,Excellent,1,0,0,1,590.25,Mid-range
+iPhone 14,512,1,99,Excellent,1,0,1,1,1650.98,Flagship
+iPhone 11,128,9,95,Fair,1,0,1,1,516.1,Mid-range
+iPhone 11,128,5,97,Good,0,0,0,1,617.16,Premium
+iPhone 15,128,9,94,Good,0,0,1,1,1111.72,Flagship
+iPhone 14,256,5,97,Fair,1,0,1,2,955.13,Flagship
+iPhone 15,256,35,77,Excellent,0,0,1,1,1214.48,Flagship
+iPhone 15,64,9,94,Good,1,0,1,1,1173.71,Flagship
+iPhone 14,128,1,99,Good,0,0,1,1,1041.11,Flagship
+iPhone 12,64,9,93,Excellent,1,0,1,1,805.14,Premium
+iPhone 13,64,16,88,Excellent,1,0,1,1,844.63,Premium
+iPhone 12,64,30,81,Fair,1,0,0,1,484.75,Mid-range
+iPhone 12,64,7,94,Excellent,0,0,1,1,780.69,Premium
+iPhone 15,512,22,80,Good,1,0,1,2,1361.68,Flagship
+iPhone 12,64,27,85,Excellent,0,0,0,1,661.29,Premium
+iPhone 11,512,21,88,Excellent,0,0,0,1,838.29,Premium
+iPhone 15,256,9,94,Good,1,0,1,2,1295.3,Flagship
+iPhone 14,128,15,93,Fair,0,1,1,1,530.79,Mid-range
+iPhone 15,128,8,92,Like New,0,0,1,1,1445.77,Flagship
+iPhone 12,64,1,99,Good,0,0,1,1,659.74,Premium
+iPhone 14,256,14,90,Poor,0,0,1,3,653.93,Premium
+iPhone 15,512,10,92,Fair,1,0,1,1,1325.28,Flagship
+iPhone 14,128,2,98,Like New,0,0,1,3,1182.73,Flagship
+iPhone 11,64,10,92,Good,0,0,1,1,505.49,Mid-range
+iPhone 13,64,10,92,Fair,0,0,0,1,530.67,Mid-range
+iPhone 14,256,10,93,Good,1,0,1,2,1129.32,Flagship
+iPhone 15,64,8,96,Good,0,0,1,1,1112.1,Flagship
+iPhone 13,64,18,85,Excellent,0,0,1,1,808.42,Premium
+iPhone 12,64,19,90,Like New,1,0,1,1,861.43,Flagship
+iPhone 15,64,6,95,Excellent,1,0,1,1,1197.26,Flagship
+iPhone 12,128,6,95,Fair,0,0,1,1,622.39,Premium
+iPhone 14,128,12,91,Excellent,1,0,1,1,1025.12,Flagship
+iPhone 15,256,56,71,Excellent,0,0,1,1,1121.02,Flagship
+iPhone 14,64,22,82,Excellent,1,0,1,1,871.09,Flagship
+iPhone 14,128,11,92,Fair,1,0,1,1,849.28,Premium
+iPhone 15,128,37,70,Fair,0,0,1,1,783.62,Premium
+iPhone 15,128,9,95,Fair,0,0,1,1,1004.8,Flagship
+iPhone 14,64,7,93,Good,1,0,1,1,873.86,Flagship
+iPhone 14,256,51,70,Good,0,0,1,2,778.69,Premium
+iPhone 12,512,2,98,Good,1,0,1,1,1159.1,Flagship
+iPhone 15,64,7,96,Excellent,0,0,1,1,1207.36,Flagship
+iPhone 13,64,41,65,Fair,1,0,1,1,516.44,Mid-range
+iPhone 11,128,1,99,Excellent,1,0,1,1,743.72,Premium
+iPhone 11,128,2,98,Good,1,0,1,1,644.53,Premium
+iPhone 14,128,53,65,Good,1,0,1,2,762.13,Premium
+iPhone 15,128,2,98,Like New,0,0,1,1,1420.95,Flagship
+iPhone 13,512,10,93,Fair,0,0,1,2,938.48,Flagship
+iPhone 14,128,4,96,Excellent,0,0,1,2,1065.09,Flagship
+iPhone 12,128,11,94,Excellent,1,0,1,1,871.5,Flagship
+iPhone 15,256,24,86,Excellent,0,0,1,1,1346.73,Flagship
+iPhone 11,128,57,65,Excellent,1,0,1,1,496.79,Mid-range
+iPhone 11,64,1,99,Good,1,0,1,1,637.68,Premium
+iPhone 13,256,60,65,Excellent,1,0,0,2,743.31,Premium
+iPhone 15,64,1,99,Good,0,0,1,1,1096.47,Flagship
+iPhone 11,256,8,92,Excellent,1,0,1,1,764.35,Premium
+iPhone 11,128,60,73,Fair,1,0,1,1,380.79,Budget
+iPhone 11,64,14,87,Like New,0,0,1,1,678.37,Premium
+iPhone 13,64,2,98,Good,1,0,1,1,845.36,Premium
+iPhone 13,128,1,99,Like New,1,0,1,2,1127.17,Flagship
+iPhone 11,256,56,65,Excellent,0,0,1,1,562.62,Mid-range
+iPhone 15,128,1,99,Poor,0,0,1,1,773.21,Premium
+iPhone 11,64,32,73,Excellent,0,0,1,1,494.11,Mid-range
+iPhone 11,64,7,96,Excellent,0,0,1,1,619.35,Premium
+iPhone 15,64,33,75,Excellent,0,0,1,1,970.43,Flagship
+iPhone 14,128,2,98,Fair,1,0,1,2,849.8,Premium
+iPhone 14,64,6,96,Excellent,0,0,0,1,922.36,Flagship
+iPhone 11,64,1,99,Like New,1,0,1,1,756.92,Premium
+iPhone 13,128,9,93,Good,0,1,0,2,464.05,Mid-range
+iPhone 15,128,3,98,Poor,1,0,1,2,804.88,Premium
+iPhone 13,128,29,81,Excellent,0,0,1,1,803.32,Premium
+iPhone 14,256,15,92,Excellent,1,0,0,1,1217.69,Flagship
+iPhone 15,256,1,99,Good,0,0,1,1,1432.88,Flagship
+iPhone 14,512,7,96,Excellent,0,0,1,2,1438.02,Flagship
+iPhone 12,64,1,99,Fair,0,0,1,2,594.79,Mid-range
+iPhone 12,64,7,96,Good,0,1,1,1,428.48,Mid-range
+iPhone 11,64,6,95,Good,1,0,0,1,517.92,Mid-range
+iPhone 13,128,12,90,Fair,0,1,1,1,421.87,Mid-range
+iPhone 12,64,7,96,Like New,1,0,1,1,890.98,Flagship
+iPhone 13,128,21,85,Fair,0,0,0,1,583.96,Mid-range
+iPhone 14,64,50,74,Like New,0,0,1,1,898.55,Flagship
+iPhone 13,64,1,99,Good,1,0,1,3,749.2,Premium
+iPhone 14,512,11,95,Excellent,1,1,0,2,940.46,Flagship
+iPhone 11,128,10,92,Excellent,0,0,1,1,628.08,Premium
+iPhone 14,64,24,83,Fair,0,0,1,2,594.89,Mid-range
+iPhone 15,512,29,79,Excellent,0,0,1,1,1537.34,Flagship
+iPhone 14,512,1,99,Excellent,1,0,1,1,1597.97,Flagship
+iPhone 15,256,4,96,Like New,1,0,0,1,1741.98,Flagship
+iPhone 12,128,10,93,Good,0,0,1,1,771.47,Premium
+iPhone 13,128,24,81,Excellent,0,0,1,2,792.96,Premium
+iPhone 11,64,3,98,Good,1,0,1,1,617.71,Premium
+iPhone 15,64,28,81,Excellent,0,0,1,1,1046.07,Flagship
+iPhone 13,512,15,87,Good,1,0,0,1,973.9,Flagship
+iPhone 15,256,23,80,Excellent,1,0,0,1,1341.66,Flagship
+iPhone 13,64,1,99,Like New,1,0,1,1,950.09,Flagship
+iPhone 12,256,17,92,Fair,0,0,1,1,703.25,Premium
+iPhone 13,64,12,90,Good,1,1,1,1,509.32,Mid-range
+iPhone 11,256,28,82,Excellent,0,0,1,1,668.01,Premium
+iPhone 15,256,11,92,Fair,0,0,1,1,1034.98,Flagship
+iPhone 12,256,4,97,Fair,1,0,0,1,738.03,Premium
+iPhone 12,128,5,95,Fair,0,0,1,1,649.03,Premium
+iPhone 14,256,31,80,Like New,1,0,1,1,1240.3,Flagship
+iPhone 11,512,26,80,Fair,1,0,1,1,595.05,Mid-range
+iPhone 14,256,4,98,Excellent,0,1,1,3,776.51,Premium
+iPhone 11,128,1,99,Excellent,1,0,1,1,739.27,Premium
+iPhone 12,64,14,91,Like New,1,0,1,1,792.37,Premium
+iPhone 14,256,5,96,Good,0,0,0,1,1018.97,Flagship
+iPhone 11,256,21,85,Fair,0,0,0,2,489.96,Mid-range
+iPhone 12,64,18,89,Like New,1,0,0,1,745.31,Premium
+iPhone 11,64,20,84,Good,0,0,1,2,508.53,Mid-range
+iPhone 12,64,8,95,Good,0,0,1,1,675.0,Premium
+iPhone 15,128,51,65,Poor,0,0,0,1,526.88,Mid-range
+iPhone 14,256,17,85,Excellent,0,1,1,1,794.59,Premium
+iPhone 15,128,14,89,Excellent,0,0,0,1,1228.23,Flagship
+iPhone 11,256,12,94,Excellent,0,0,1,1,756.32,Premium
+iPhone 14,64,18,87,Fair,0,0,0,1,591.87,Mid-range
+iPhone 11,512,10,94,Good,0,1,1,2,512.14,Mid-range
+iPhone 12,64,8,94,Like New,0,0,1,1,878.76,Flagship
+iPhone 12,256,3,97,Fair,0,0,0,3,634.63,Premium
+iPhone 13,128,35,82,Good,1,1,0,1,444.11,Mid-range
+iPhone 11,512,10,91,Excellent,1,0,0,1,891.6,Flagship
+iPhone 11,64,11,91,Good,1,1,1,2,340.64,Budget
+iPhone 13,64,23,88,Good,0,0,1,1,727.83,Premium
+iPhone 15,64,4,97,Like New,0,1,0,1,794.95,Premium
+iPhone 15,64,1,99,Good,0,0,1,1,1093.39,Flagship
+iPhone 11,64,2,98,Fair,0,0,1,1,447.39,Mid-range
+iPhone 12,128,3,98,Excellent,0,0,1,2,788.6,Premium
+iPhone 12,256,7,94,Good,0,0,1,1,832.53,Premium
+iPhone 14,128,6,96,Like New,0,0,0,1,1147.14,Flagship
+iPhone 15,256,14,93,Like New,0,0,1,1,1544.9,Flagship
+iPhone 11,64,7,95,Fair,0,0,1,1,437.66,Mid-range
+iPhone 13,64,2,98,Excellent,0,0,0,1,843.65,Premium
+iPhone 15,256,23,88,Good,0,0,0,2,1108.01,Flagship
+iPhone 15,64,6,96,Excellent,1,0,1,1,1282.67,Flagship
+iPhone 11,128,41,70,Fair,0,0,0,1,397.38,Budget
+iPhone 12,128,17,89,Like New,0,0,0,1,837.07,Premium
+iPhone 15,64,3,97,Fair,1,0,1,1,948.05,Flagship
+iPhone 11,128,2,98,Excellent,1,1,0,1,459.38,Mid-range
+iPhone 12,128,3,97,Excellent,0,0,1,1,877.41,Flagship
+iPhone 15,512,17,85,Good,0,0,1,1,1436.73,Flagship
+iPhone 13,128,1,99,Like New,0,0,1,1,1018.25,Flagship
+iPhone 11,128,4,97,Good,0,0,0,1,544.12,Mid-range
+iPhone 13,128,1,99,Excellent,1,0,1,3,993.36,Flagship
+iPhone 13,256,12,89,Good,0,0,1,1,976.65,Flagship
+iPhone 12,512,1,99,Excellent,0,0,1,1,1129.39,Flagship
+iPhone 12,128,18,87,Good,0,0,1,1,733.85,Premium
+iPhone 14,64,1,99,Excellent,0,0,1,3,915.01,Flagship
+iPhone 12,128,15,89,Good,1,1,1,1,478.34,Mid-range
+iPhone 15,512,18,84,Good,0,0,1,1,1363.58,Flagship
+iPhone 14,512,10,91,Good,0,0,0,1,1197.91,Flagship
+iPhone 12,64,7,96,Excellent,0,0,1,1,776.86,Premium
+iPhone 12,512,3,97,Excellent,0,0,1,2,1044.64,Flagship
+iPhone 14,64,3,98,Good,1,1,1,1,617.67,Premium
+iPhone 13,128,6,96,Like New,1,0,1,2,1041.07,Flagship
+iPhone 11,64,60,67,Excellent,0,0,0,1,445.24,Mid-range
+iPhone 11,256,15,88,Good,0,0,0,1,610.96,Premium
+iPhone 14,64,21,87,Good,0,0,1,1,789.08,Premium
+iPhone 13,128,36,83,Excellent,0,0,1,1,765.13,Premium
+iPhone 15,256,39,69,Excellent,0,0,0,1,1189.76,Flagship
+iPhone 13,128,10,94,Good,0,0,1,2,847.08,Premium
+iPhone 14,128,6,96,Good,1,0,1,2,969.11,Flagship
+iPhone 11,256,15,87,Like New,0,0,1,1,837.47,Premium
+iPhone 15,256,6,96,Good,0,0,1,2,1292.93,Flagship
+iPhone 11,64,7,94,Like New,1,0,1,1,684.02,Premium
+iPhone 13,64,1,99,Good,1,0,1,1,807.91,Premium
+iPhone 11,128,16,87,Fair,0,0,0,1,439.53,Mid-range
+iPhone 15,128,9,92,Good,0,0,1,2,1152.21,Flagship
+iPhone 12,128,7,97,Excellent,1,0,1,1,906.59,Flagship
+iPhone 14,256,18,86,Excellent,0,0,1,1,1111.82,Flagship
+iPhone 15,64,27,77,Good,1,0,0,2,828.4,Premium
+iPhone 14,64,19,84,Good,0,0,1,3,717.4,Premium
+iPhone 15,128,5,97,Good,1,1,1,1,846.37,Premium
+iPhone 12,64,37,78,Excellent,0,0,1,1,594.08,Mid-range
+iPhone 11,128,7,95,Good,1,0,0,1,572.15,Mid-range
+iPhone 14,256,2,99,Like New,0,0,0,1,1342.04,Flagship
+iPhone 14,256,10,92,Good,0,0,1,1,1034.92,Flagship
+iPhone 15,64,7,94,Good,1,1,1,1,755.9,Premium
+iPhone 12,512,7,95,Good,0,0,1,1,1051.85,Flagship
+iPhone 15,128,3,97,Good,0,0,0,2,1039.12,Flagship
+iPhone 14,256,19,90,Good,0,0,1,2,1057.86,Flagship
+iPhone 14,64,15,91,Like New,0,0,0,3,934.44,Flagship
+iPhone 12,256,23,82,Like New,0,0,0,2,869.66,Flagship
+iPhone 13,512,3,98,Good,1,1,1,2,771.81,Premium
+iPhone 14,128,3,98,Excellent,0,0,1,2,1092.07,Flagship
+iPhone 13,512,7,95,Good,1,0,0,1,1037.74,Flagship
+iPhone 11,64,12,89,Like New,1,0,1,3,687.69,Premium
+iPhone 14,256,8,93,Good,0,0,1,2,1003.8,Flagship
+iPhone 13,64,9,93,Excellent,0,0,1,1,835.85,Premium
+iPhone 14,64,12,92,Like New,1,0,1,1,1085.26,Flagship
+iPhone 14,512,10,93,Good,1,0,1,2,1316.05,Flagship
+iPhone 14,128,1,99,Good,1,0,0,2,965.73,Flagship
+iPhone 15,512,16,90,Excellent,0,0,1,1,1740.37,Flagship
+iPhone 11,128,26,88,Good,1,0,0,2,560.11,Mid-range
+iPhone 13,128,21,87,Fair,0,1,0,1,376.94,Budget
+iPhone 14,512,19,83,Good,1,0,1,1,1195.04,Flagship
+iPhone 14,256,6,96,Good,0,0,0,2,944.49,Flagship
+iPhone 12,256,17,87,Fair,0,0,1,1,612.13,Premium
+iPhone 14,128,1,99,Good,0,1,1,1,671.64,Premium
+iPhone 12,128,21,82,Good,0,0,0,2,590.39,Mid-range
+iPhone 13,128,8,94,Excellent,0,0,1,2,848.41,Premium
+iPhone 14,128,10,91,Like New,0,0,0,1,1126.81,Flagship
+iPhone 14,512,37,71,Good,1,0,1,2,1072.9,Flagship
+iPhone 12,512,12,91,Excellent,1,0,1,2,1166.62,Flagship
+iPhone 14,128,26,79,Fair,0,0,1,2,647.96,Premium
+iPhone 14,64,28,77,Excellent,0,0,1,1,784.78,Premium
+iPhone 12,64,41,65,Excellent,0,0,1,1,604.48,Premium
+iPhone 15,64,9,94,Excellent,0,0,1,2,1089.41,Flagship
+iPhone 15,256,1,99,Good,0,0,0,1,1332.24,Flagship
+iPhone 11,256,36,67,Excellent,0,0,1,1,652.29,Premium
+iPhone 11,128,4,98,Good,0,0,0,1,604.25,Premium
+iPhone 12,128,11,90,Good,1,1,0,1,471.24,Mid-range
+iPhone 13,128,4,97,Good,1,0,1,1,852.87,Flagship
+iPhone 14,256,41,65,Excellent,1,0,0,1,964.39,Flagship
+iPhone 11,64,8,93,Good,1,0,0,1,566.48,Mid-range
+iPhone 11,512,2,98,Like New,1,0,1,1,1053.13,Flagship
+iPhone 15,128,9,95,Good,0,0,0,1,1150.9,Flagship
+iPhone 15,64,39,69,Good,0,0,0,2,747.47,Premium
+iPhone 14,512,5,96,Good,1,0,1,1,1446.09,Flagship
+iPhone 15,256,10,94,Good,1,0,1,1,1333.5,Flagship
+iPhone 15,128,1,99,Poor,0,0,0,1,757.16,Premium
+iPhone 12,128,40,82,Good,0,0,1,1,596.14,Mid-range
+iPhone 15,64,31,75,Excellent,0,0,1,2,1011.29,Flagship
+iPhone 15,64,7,94,Poor,0,0,1,1,640.37,Premium
+iPhone 11,128,3,97,Good,0,0,0,2,561.65,Mid-range
+iPhone 15,256,2,99,Excellent,1,0,1,2,1619.31,Flagship
+iPhone 15,128,20,84,Good,1,1,1,1,726.95,Premium
+iPhone 12,64,9,94,Fair,0,0,1,1,513.23,Mid-range
+iPhone 14,64,13,88,Excellent,1,0,1,1,1010.91,Flagship
+iPhone 15,128,32,71,Good,0,0,1,1,934.83,Flagship
+iPhone 14,128,1,99,Fair,1,0,0,1,781.57,Premium
+iPhone 13,64,5,95,Fair,0,0,1,1,585.46,Mid-range
+iPhone 12,64,21,87,Good,0,0,1,2,577.15,Mid-range
+iPhone 14,128,34,82,Excellent,0,0,1,1,908.3,Flagship
+iPhone 13,128,24,81,Excellent,1,0,1,2,877.43,Flagship
+iPhone 13,512,7,94,Good,0,1,1,1,746.28,Premium
+iPhone 11,64,3,98,Like New,0,0,0,2,596.99,Mid-range
+iPhone 11,256,18,86,Good,0,1,1,1,399.08,Budget
+iPhone 13,64,25,77,Fair,1,0,0,1,486.79,Mid-range
+iPhone 13,128,1,99,Excellent,0,0,1,1,993.68,Flagship
+iPhone 14,128,50,66,Good,0,0,0,1,683.24,Premium
+iPhone 14,128,25,79,Good,1,0,0,1,813.99,Premium
+iPhone 15,128,4,97,Good,0,0,0,1,1114.43,Flagship
+iPhone 14,64,11,91,Excellent,1,0,1,1,973.7,Flagship
+iPhone 12,64,1,99,Excellent,1,0,1,2,836.96,Premium
+iPhone 14,64,1,99,Like New,0,0,1,1,1042.8,Flagship
+iPhone 13,128,15,91,Fair,0,0,0,3,595.26,Mid-range
+iPhone 13,128,28,84,Good,0,0,1,1,746.6,Premium
+iPhone 15,128,4,98,Fair,0,0,1,1,997.26,Flagship
+iPhone 11,128,21,83,Excellent,0,1,1,1,428.62,Mid-range
+iPhone 13,64,15,89,Excellent,0,0,1,1,823.43,Premium
+iPhone 15,128,40,77,Excellent,0,0,1,1,1036.59,Flagship
+iPhone 12,64,18,89,Good,0,0,1,1,592.73,Mid-range
+iPhone 12,256,9,92,Excellent,0,0,1,2,896.65,Flagship
+iPhone 14,128,2,99,Good,0,0,1,2,1018.0,Flagship
+iPhone 14,512,18,85,Like New,0,0,0,1,1385.75,Flagship
+iPhone 15,64,3,97,Excellent,0,1,0,1,749.36,Premium
+iPhone 15,64,2,99,Excellent,0,0,1,1,1272.44,Flagship
+iPhone 13,64,31,87,Good,0,0,1,2,685.76,Premium
+iPhone 14,128,10,95,Good,1,0,1,1,946.54,Flagship
+iPhone 14,64,1,99,Like New,0,0,1,2,1074.81,Flagship
+iPhone 12,128,5,96,Like New,0,0,1,1,952.39,Flagship
+iPhone 14,128,16,87,Like New,0,0,1,1,1039.89,Flagship
+iPhone 14,128,13,89,Fair,1,0,1,1,804.2,Premium
+iPhone 14,256,14,88,Like New,0,1,1,1,892.81,Flagship
+iPhone 12,128,16,91,Good,0,0,0,1,679.43,Premium
+iPhone 13,512,60,65,Excellent,1,0,1,1,1025.56,Flagship
+iPhone 15,256,16,90,Excellent,1,0,1,1,1608.35,Flagship
+iPhone 15,64,12,89,Good,1,0,1,1,1092.73,Flagship
+iPhone 11,64,1,99,Like New,0,0,1,1,720.27,Premium
+iPhone 14,128,8,95,Excellent,1,0,1,1,1132.24,Flagship
+iPhone 12,128,5,97,Good,1,0,1,1,800.88,Premium
+iPhone 12,256,12,93,Excellent,0,1,1,2,580.37,Mid-range
+iPhone 14,256,11,90,Good,0,0,1,1,1068.96,Flagship
+iPhone 13,256,34,80,Good,1,0,1,3,789.52,Premium
+iPhone 14,64,7,95,Excellent,0,0,1,2,1000.23,Flagship
+iPhone 13,64,28,88,Good,0,0,1,1,642.96,Premium
+iPhone 12,128,32,81,Good,0,1,0,2,380.82,Budget
+iPhone 11,128,1,99,Like New,0,0,1,1,827.84,Premium
+iPhone 14,128,1,99,Poor,0,0,0,1,628.5,Premium
+iPhone 13,128,1,99,Fair,1,0,1,1,737.38,Premium
+iPhone 15,512,30,83,Fair,0,1,1,1,753.69,Premium
+iPhone 13,256,11,90,Poor,1,1,1,1,415.86,Mid-range
+iPhone 11,64,12,92,Good,0,0,0,2,493.51,Mid-range
+iPhone 14,128,60,65,Like New,1,0,1,1,854.02,Flagship
+iPhone 11,64,5,96,Good,0,0,1,3,491.67,Mid-range
+iPhone 12,128,18,89,Good,1,0,1,2,730.22,Premium
+iPhone 15,128,35,84,Good,1,0,0,1,1053.47,Flagship
+iPhone 15,64,7,95,Like New,1,0,1,1,1366.06,Flagship
+iPhone 13,128,10,95,Fair,0,0,1,1,696.42,Premium
+iPhone 14,512,2,98,Good,1,0,0,2,1337.25,Flagship
+iPhone 11,128,6,96,Excellent,0,0,0,1,617.19,Premium
+iPhone 15,128,11,92,Good,0,1,1,2,732.76,Premium
+iPhone 13,128,11,91,Excellent,0,0,1,1,891.21,Flagship
+iPhone 11,128,2,98,Good,0,0,1,1,597.38,Mid-range
+iPhone 13,64,8,96,Excellent,0,0,1,2,779.6,Premium
+iPhone 15,128,1,99,Good,0,0,1,1,1187.36,Flagship
+iPhone 12,64,4,98,Good,1,0,1,1,732.96,Premium
+iPhone 13,64,2,98,Good,1,0,0,1,766.65,Premium
+iPhone 11,64,4,97,Good,0,0,1,2,575.52,Mid-range
+iPhone 15,512,60,65,Good,0,1,1,2,713.89,Premium
+iPhone 13,512,1,99,Good,1,0,1,1,1257.32,Flagship
+iPhone 14,64,52,65,Like New,1,0,0,1,834.44,Premium
+iPhone 14,64,2,98,Good,0,0,1,1,857.62,Flagship
+iPhone 14,256,3,98,Good,1,0,0,1,1146.69,Flagship
+iPhone 13,256,2,98,Good,1,1,1,1,649.89,Premium
+iPhone 14,128,9,93,Like New,0,0,1,2,1073.02,Flagship
+iPhone 15,64,1,99,Good,1,0,1,1,1081.3,Flagship
+iPhone 13,512,5,96,Excellent,0,0,1,2,1168.83,Flagship
+iPhone 11,128,1,99,Excellent,0,0,0,3,596.17,Mid-range
+iPhone 14,64,24,82,Excellent,0,0,1,1,898.97,Flagship
+iPhone 13,256,1,99,Excellent,0,0,0,1,973.75,Flagship
+iPhone 12,64,5,97,Good,0,0,1,1,716.15,Premium
+iPhone 12,256,6,97,Poor,0,0,1,1,549.49,Mid-range
+iPhone 12,64,8,96,Fair,0,1,1,1,357.25,Budget
+iPhone 11,128,7,95,Excellent,1,0,1,1,715.91,Premium
+iPhone 12,64,37,72,Excellent,1,0,1,1,629.77,Premium
+iPhone 15,64,7,96,Poor,0,0,0,1,607.27,Premium
+iPhone 11,256,36,77,Fair,0,0,1,1,501.62,Mid-range
+iPhone 11,256,34,84,Good,0,0,1,1,611.68,Premium
+iPhone 11,128,15,90,Like New,0,1,0,1,464.1,Mid-range
+iPhone 12,512,19,90,Good,0,0,1,1,925.85,Flagship
+iPhone 13,64,43,80,Poor,0,1,0,3,217.01,Budget
+iPhone 13,128,1,99,Good,0,0,0,1,805.21,Premium
+iPhone 11,512,1,99,Good,1,0,0,1,852.48,Flagship
+iPhone 13,64,1,99,Poor,0,0,1,1,520.59,Mid-range
+iPhone 14,128,9,95,Fair,0,0,1,2,817.24,Premium
+iPhone 15,64,4,97,Good,0,0,1,1,1056.77,Flagship
+iPhone 15,256,14,91,Excellent,1,0,0,1,1356.93,Flagship
+iPhone 12,64,4,96,Excellent,0,0,1,1,760.51,Premium
+iPhone 12,64,55,67,Excellent,1,0,1,1,628.41,Premium
+iPhone 13,256,16,86,Excellent,0,0,0,1,964.06,Flagship
+iPhone 14,128,3,98,Like New,0,0,0,1,1137.36,Flagship
+iPhone 13,256,3,98,Good,1,0,1,1,1020.53,Flagship
+iPhone 12,64,1,99,Good,1,0,1,1,689.48,Premium
+iPhone 15,256,7,96,Excellent,1,0,1,1,1653.44,Flagship
+iPhone 15,128,30,79,Good,1,0,0,1,973.27,Flagship
+iPhone 11,64,1,99,Excellent,0,1,1,1,400.25,Mid-range
+iPhone 13,64,9,93,Good,0,0,1,2,720.85,Premium
+iPhone 14,256,23,86,Good,0,0,0,2,923.04,Flagship
+iPhone 14,256,26,84,Fair,0,0,1,1,799.97,Premium
+iPhone 14,64,19,87,Good,1,0,1,1,899.69,Flagship
+iPhone 15,128,13,89,Good,0,0,1,1,1154.22,Flagship
+iPhone 15,64,1,99,Like New,1,0,0,1,1264.31,Flagship
+iPhone 13,512,9,93,Like New,0,0,0,1,1265.02,Flagship
+iPhone 14,64,5,95,Excellent,1,0,0,1,997.82,Flagship
+iPhone 13,64,6,95,Good,0,0,0,1,661.07,Premium
+iPhone 11,128,19,84,Excellent,0,0,1,1,643.27,Premium
+iPhone 14,64,10,91,Fair,0,0,1,1,662.62,Premium
+iPhone 12,128,13,88,Excellent,0,0,1,1,808.16,Premium
+iPhone 11,128,9,94,Good,0,0,0,1,529.32,Mid-range
+iPhone 14,128,27,79,Excellent,1,1,0,1,574.35,Mid-range
+iPhone 12,256,1,99,Good,0,1,1,1,577.4,Mid-range
+iPhone 12,128,5,97,Good,0,0,0,2,675.96,Premium
+iPhone 14,64,3,98,Excellent,1,0,1,1,980.89,Flagship
+iPhone 15,256,11,90,Good,1,0,1,2,1306.95,Flagship
+iPhone 12,64,5,97,Good,1,0,0,3,655.25,Premium
+iPhone 15,256,4,97,Good,0,0,1,1,1469.62,Flagship
+iPhone 15,64,2,98,Fair,1,0,1,1,896.29,Flagship
+iPhone 14,512,19,87,Like New,0,1,1,2,919.3,Flagship
+iPhone 14,256,2,98,Fair,0,0,1,2,909.87,Flagship
+iPhone 14,128,5,97,Excellent,0,0,1,1,1068.53,Flagship
+iPhone 15,64,58,70,Fair,1,0,1,1,650.36,Premium
+iPhone 11,64,6,96,Poor,0,0,1,1,341.11,Budget
+iPhone 12,512,19,83,Excellent,1,0,1,1,1102.38,Flagship
+iPhone 15,512,3,97,Excellent,1,0,1,1,2046.32,Flagship
+iPhone 12,64,5,96,Good,0,0,0,1,631.58,Premium
+iPhone 11,64,19,88,Excellent,0,0,1,1,558.77,Mid-range
+iPhone 12,128,15,93,Like New,0,0,1,1,869.59,Flagship
+iPhone 14,256,7,95,Poor,0,0,1,1,765.68,Premium
+iPhone 13,128,27,82,Good,0,0,1,2,692.27,Premium
+iPhone 14,256,16,86,Like New,0,0,1,1,1341.26,Flagship
+iPhone 12,256,11,95,Like New,0,0,1,2,986.82,Flagship
+iPhone 12,64,10,92,Like New,1,1,1,1,576.74,Mid-range
+iPhone 12,128,5,97,Good,1,0,0,1,697.48,Premium
+iPhone 11,64,2,99,Poor,0,0,1,1,366.41,Budget
+iPhone 13,256,1,99,Like New,0,0,1,1,1295.66,Flagship
+iPhone 11,256,9,92,Fair,0,1,1,2,346.87,Budget
+iPhone 15,128,4,97,Good,0,1,1,1,746.12,Premium
+iPhone 15,128,4,97,Fair,1,0,0,1,975.34,Flagship
+iPhone 11,64,23,79,Fair,1,0,1,1,405.82,Mid-range
+iPhone 14,256,3,97,Like New,1,0,1,1,1394.11,Flagship
+iPhone 14,256,1,99,Fair,1,0,1,1,1045.21,Flagship
+iPhone 13,64,6,96,Good,0,0,0,1,684.13,Premium
+iPhone 14,256,2,98,Good,1,0,1,1,1257.86,Flagship
+iPhone 13,256,14,88,Good,0,0,1,1,858.74,Flagship
+iPhone 13,128,28,85,Like New,0,0,1,2,949.3,Flagship
+iPhone 11,256,2,99,Good,1,0,1,2,706.79,Premium
+iPhone 11,64,41,69,Poor,0,0,0,1,267.43,Budget
+iPhone 11,64,16,87,Excellent,1,0,1,1,626.37,Premium
+iPhone 12,256,1,99,Good,1,0,0,1,828.99,Premium
+iPhone 11,128,11,94,Good,1,0,1,1,608.4,Premium
+iPhone 13,64,28,76,Good,0,0,0,1,573.13,Mid-range
+iPhone 11,256,27,77,Good,0,0,1,1,565.54,Mid-range
+iPhone 14,64,2,98,Good,1,0,0,3,865.06,Flagship
+iPhone 15,64,15,89,Like New,1,0,1,1,1304.08,Flagship
+iPhone 15,128,17,91,Good,0,0,1,1,1093.57,Flagship
+iPhone 11,64,14,94,Good,0,0,1,1,523.33,Mid-range
+iPhone 12,256,13,91,Poor,0,0,1,2,499.76,Mid-range
+iPhone 12,128,1,99,Good,0,0,1,2,715.46,Premium
+iPhone 13,128,10,92,Good,0,0,1,1,829.31,Premium
+iPhone 12,128,3,98,Like New,1,0,0,3,859.53,Flagship
+iPhone 13,256,4,97,Good,0,0,1,2,883.85,Flagship
+iPhone 12,64,3,98,Good,1,0,1,2,703.17,Premium
+iPhone 13,128,56,65,Good,1,0,0,1,597.85,Mid-range
+iPhone 15,256,8,93,Like New,1,0,0,1,1706.85,Flagship
+iPhone 13,128,6,95,Excellent,0,0,1,1,953.92,Flagship
+iPhone 11,64,2,98,Like New,0,0,0,1,651.07,Premium
+iPhone 13,64,38,78,Good,0,0,1,1,585.39,Mid-range
+iPhone 14,128,13,90,Good,0,0,0,1,899.48,Flagship
+iPhone 15,64,1,99,Excellent,1,1,1,2,798.83,Premium
+iPhone 11,64,60,65,Good,1,0,0,1,415.66,Mid-range
+iPhone 12,128,1,99,Excellent,0,0,1,1,817.37,Premium
+iPhone 13,128,5,96,Fair,0,0,1,1,737.16,Premium
+iPhone 14,128,5,95,Poor,0,0,0,1,559.7,Mid-range
+iPhone 14,64,9,96,Like New,0,0,1,2,1003.02,Flagship
+iPhone 11,128,25,83,Like New,0,0,1,3,672.42,Premium
+iPhone 12,128,4,96,Good,0,0,1,2,699.01,Premium
+iPhone 14,128,16,92,Good,0,1,0,1,562.27,Mid-range
+iPhone 12,128,1,99,Good,0,0,1,1,745.55,Premium
+iPhone 12,128,14,90,Excellent,0,0,1,1,790.35,Premium
+iPhone 14,128,25,77,Fair,0,0,0,3,614.54,Premium
+iPhone 13,256,1,99,Like New,1,0,1,1,1256.19,Flagship
+iPhone 11,64,8,93,Like New,1,0,1,2,663.92,Premium
+iPhone 15,128,17,91,Excellent,1,0,1,1,1380.71,Flagship
+iPhone 13,128,7,95,Fair,1,0,1,2,747.37,Premium
+iPhone 15,64,15,86,Like New,0,0,1,3,1230.37,Flagship
+iPhone 11,64,1,99,Excellent,1,0,1,3,644.99,Premium
+iPhone 11,256,33,84,Fair,1,0,1,1,555.52,Mid-range
+iPhone 12,64,9,96,Excellent,0,0,0,1,657.19,Premium
+iPhone 13,512,9,92,Good,0,0,0,1,1034.22,Flagship
+iPhone 12,128,2,99,Poor,0,0,1,1,486.78,Mid-range
+iPhone 12,64,44,65,Like New,0,0,1,1,594.92,Mid-range
+iPhone 12,128,10,95,Excellent,0,0,0,1,815.8,Premium
+iPhone 12,64,6,96,Fair,0,0,0,1,518.47,Mid-range
+iPhone 11,128,3,97,Good,0,0,1,1,663.93,Premium
+iPhone 12,128,17,88,Good,1,0,1,2,694.69,Premium
+iPhone 12,128,13,91,Fair,1,0,1,1,644.4,Premium
+iPhone 13,64,8,93,Like New,0,0,1,1,959.35,Flagship
+iPhone 11,256,7,96,Like New,0,0,1,3,767.21,Premium
+iPhone 15,256,1,99,Good,0,0,0,1,1256.32,Flagship
+iPhone 13,128,1,99,Like New,1,0,0,1,1005.39,Flagship
+iPhone 12,128,24,88,Fair,0,0,1,1,547.93,Mid-range
+iPhone 11,128,2,99,Excellent,1,0,1,1,763.84,Premium
+iPhone 13,64,38,69,Excellent,1,0,0,1,692.58,Premium
+iPhone 13,128,6,94,Good,1,0,1,1,843.11,Premium
+iPhone 11,64,1,99,Good,0,0,0,2,527.36,Mid-range
+iPhone 11,128,20,87,Fair,0,0,0,1,411.57,Mid-range
+iPhone 13,128,20,86,Good,1,0,1,2,747.71,Premium
+iPhone 11,64,11,92,Fair,0,0,0,1,386.41,Budget
+iPhone 14,64,17,92,Excellent,1,0,1,1,937.56,Flagship
+iPhone 11,256,22,86,Good,1,0,1,1,672.66,Premium
+iPhone 15,64,9,92,Like New,0,0,1,1,1351.14,Flagship
+iPhone 15,256,5,97,Excellent,0,0,0,2,1467.63,Flagship
+iPhone 15,128,11,90,Excellent,1,0,1,1,1284.03,Flagship
+iPhone 13,128,11,93,Good,0,0,1,1,809.84,Premium
+iPhone 14,256,1,99,Good,0,0,0,2,1095.08,Flagship
+iPhone 15,256,3,97,Good,0,0,0,1,1230.28,Flagship
+iPhone 14,64,3,97,Like New,1,0,1,1,1183.39,Flagship
+iPhone 14,128,1,99,Good,1,0,1,2,1072.45,Flagship
+iPhone 14,256,1,99,Excellent,1,0,1,1,1374.72,Flagship
+iPhone 14,128,37,73,Excellent,0,0,1,2,889.49,Flagship
+iPhone 12,64,7,93,Fair,0,0,0,1,519.03,Mid-range
+iPhone 11,256,17,92,Excellent,1,0,1,1,764.46,Premium
+iPhone 11,64,11,92,Good,0,0,1,1,566.56,Mid-range
+iPhone 13,256,11,93,Excellent,0,0,1,1,1009.12,Flagship
+iPhone 13,64,4,98,Fair,1,0,1,1,630.56,Premium
+iPhone 12,256,3,98,Excellent,0,0,1,1,1045.7,Flagship
+iPhone 14,128,5,96,Excellent,0,0,1,2,998.53,Flagship
+iPhone 12,64,6,96,Fair,0,0,1,1,526.01,Mid-range
+iPhone 15,64,59,65,Good,0,0,1,1,770.55,Premium
+iPhone 14,64,6,96,Good,0,0,1,1,874.9,Flagship
+iPhone 13,128,2,98,Excellent,1,0,1,1,939.2,Flagship
+iPhone 14,128,13,90,Excellent,1,0,0,1,1070.34,Flagship
+iPhone 13,512,1,99,Good,0,0,1,1,1160.21,Flagship
+iPhone 12,128,14,92,Good,0,0,0,1,689.94,Premium
+iPhone 13,128,8,96,Fair,0,0,1,1,731.91,Premium
+iPhone 15,512,16,91,Excellent,0,0,1,1,1589.44,Flagship
+iPhone 13,256,6,96,Good,1,0,0,1,941.81,Flagship
+iPhone 14,256,5,97,Fair,0,0,1,1,955.01,Flagship
+iPhone 15,128,6,97,Fair,0,0,1,1,923.48,Flagship
+iPhone 13,128,4,97,Fair,1,0,0,2,674.43,Premium
+iPhone 13,128,14,88,Good,1,0,0,1,787.97,Premium
+iPhone 13,64,1,99,Excellent,0,0,0,2,760.93,Premium
+iPhone 14,256,33,77,Excellent,1,0,1,1,1032.03,Flagship
+iPhone 12,128,5,95,Like New,1,1,0,2,604.82,Premium
+iPhone 13,64,2,98,Excellent,0,0,1,3,785.66,Premium
+iPhone 12,128,14,89,Excellent,1,0,1,2,799.6,Premium
+iPhone 14,256,16,86,Good,0,1,0,1,604.85,Premium
+iPhone 15,64,19,90,Good,1,0,1,2,1059.79,Flagship
+iPhone 12,256,4,96,Fair,1,0,1,1,739.59,Premium
+iPhone 11,64,12,90,Like New,0,0,0,1,611.36,Premium
+iPhone 11,512,29,78,Excellent,1,0,1,1,894.11,Flagship
+iPhone 11,64,11,90,Like New,0,0,0,1,618.54,Premium
+iPhone 13,64,16,85,Excellent,0,0,1,1,813.71,Premium
+iPhone 13,64,38,70,Excellent,0,0,0,1,660.51,Premium
+iPhone 15,128,10,92,Excellent,0,0,1,3,1149.03,Flagship
+iPhone 12,128,25,87,Good,1,0,1,1,706.47,Premium
+iPhone 14,128,1,99,Excellent,1,0,1,1,1107.23,Flagship
+iPhone 14,256,34,71,Excellent,1,0,0,2,956.74,Flagship
+iPhone 15,256,3,97,Excellent,0,0,0,1,1522.02,Flagship
+iPhone 15,64,25,85,Excellent,0,0,0,1,934.14,Flagship
+iPhone 13,128,30,81,Excellent,1,0,0,1,786.71,Premium
+iPhone 11,128,15,92,Excellent,0,0,1,1,637.28,Premium
+iPhone 11,256,6,97,Excellent,0,0,1,1,807.67,Premium
+iPhone 15,64,23,89,Excellent,1,0,1,1,1102.49,Flagship
+iPhone 11,64,17,85,Good,1,0,0,2,496.83,Mid-range
+iPhone 14,128,8,95,Excellent,1,0,1,1,1159.07,Flagship
+iPhone 13,256,19,89,Fair,1,0,1,1,785.63,Premium
+iPhone 14,64,10,93,Good,0,0,0,1,742.82,Premium
+iPhone 11,64,1,99,Excellent,1,0,1,1,636.82,Premium
+iPhone 15,128,21,83,Like New,1,1,1,1,893.02,Flagship
+iPhone 14,64,15,90,Excellent,1,0,1,1,962.87,Flagship
+iPhone 13,128,16,92,Good,1,0,1,2,805.41,Premium
+iPhone 12,128,7,95,Excellent,0,0,1,1,839.78,Premium
+iPhone 11,256,6,95,Good,1,0,1,2,698.63,Premium
+iPhone 14,64,1,99,Like New,0,0,1,1,1137.93,Flagship
+iPhone 11,256,1,99,Good,0,0,1,1,763.77,Premium
+iPhone 12,64,15,87,Excellent,0,0,1,2,662.28,Premium
+iPhone 14,64,7,94,Excellent,1,0,1,1,1013.13,Flagship
+iPhone 12,256,27,83,Fair,0,0,1,2,570.91,Mid-range
+iPhone 13,256,1,99,Excellent,1,0,0,1,1006.01,Flagship
+iPhone 13,512,5,97,Excellent,0,1,1,2,768.0,Premium
+iPhone 13,256,14,88,Excellent,0,0,0,3,909.42,Flagship
+iPhone 12,128,5,97,Poor,0,0,1,3,447.24,Mid-range
+iPhone 11,128,12,94,Like New,0,0,1,1,718.49,Premium
+iPhone 14,64,28,79,Fair,0,0,0,1,612.71,Premium
+iPhone 12,64,7,95,Excellent,1,0,0,2,742.66,Premium
+iPhone 11,128,24,86,Good,1,0,1,3,536.23,Mid-range
+iPhone 13,64,1,99,Excellent,1,0,0,2,873.28,Flagship
+iPhone 15,128,2,99,Fair,0,0,1,1,1014.43,Flagship
+iPhone 12,256,17,89,Good,0,0,1,2,749.54,Premium
+iPhone 12,64,45,75,Like New,1,0,0,1,640.0,Premium
+iPhone 13,128,4,97,Excellent,0,0,1,1,993.5,Flagship
+iPhone 14,128,7,94,Good,1,0,1,1,1008.62,Flagship
+iPhone 11,512,14,93,Like New,0,1,1,1,635.17,Premium
+iPhone 12,64,2,98,Good,0,0,1,1,689.0,Premium
+iPhone 12,64,20,89,Good,0,0,0,1,567.98,Mid-range
+iPhone 13,128,8,93,Like New,1,0,0,2,891.08,Flagship
+iPhone 12,128,3,98,Poor,0,0,1,1,516.32,Mid-range
+iPhone 13,128,32,86,Fair,0,0,1,2,604.14,Premium
+iPhone 14,128,7,93,Poor,1,0,1,1,639.82,Premium
+iPhone 14,64,17,85,Excellent,0,0,1,1,838.77,Premium
+iPhone 14,256,9,95,Excellent,0,0,1,1,1277.41,Flagship
+iPhone 15,256,50,65,Good,0,0,1,2,1017.93,Flagship
+iPhone 13,128,16,85,Good,1,0,1,1,767.18,Premium
+iPhone 11,256,7,96,Fair,0,0,0,1,515.64,Mid-range
+iPhone 11,128,1,99,Good,0,0,1,1,671.15,Premium
+iPhone 15,128,2,99,Like New,1,0,1,2,1559.35,Flagship
+iPhone 11,128,17,86,Good,0,0,1,1,560.23,Mid-range
+iPhone 13,256,1,99,Good,1,0,1,1,974.61,Flagship
+iPhone 11,512,1,99,Good,0,0,0,1,785.88,Premium
+iPhone 13,256,13,94,Poor,0,0,1,1,636.41,Premium
+iPhone 12,512,2,98,Good,0,0,1,2,946.19,Flagship
+iPhone 13,256,1,99,Good,0,0,0,1,919.98,Flagship
+iPhone 12,256,8,94,Good,0,1,1,1,562.9,Mid-range
+iPhone 13,128,3,97,Good,1,1,0,1,561.04,Mid-range
+iPhone 14,128,14,90,Excellent,1,0,1,1,1103.08,Flagship
+iPhone 15,128,13,92,Fair,1,0,1,1,970.21,Flagship
+iPhone 15,256,1,99,Like New,1,0,0,1,1641.31,Flagship
+iPhone 12,128,10,91,Excellent,1,0,1,1,883.61,Flagship
+iPhone 14,256,1,99,Excellent,0,0,1,2,1233.17,Flagship
+iPhone 11,64,4,97,Like New,1,0,1,1,728.73,Premium
+iPhone 12,512,3,97,Excellent,0,0,1,1,1076.37,Flagship
+iPhone 11,256,19,90,Good,0,0,1,3,658.75,Premium
+iPhone 13,128,8,95,Excellent,0,0,1,1,955.43,Flagship
+iPhone 13,128,1,99,Good,0,0,1,2,822.31,Premium
+iPhone 12,512,14,91,Good,1,0,1,1,1011.68,Flagship
+iPhone 11,512,12,92,Good,0,0,1,1,767.48,Premium
+iPhone 13,128,1,99,Like New,0,0,1,1,1010.74,Flagship
+iPhone 11,64,9,94,Excellent,0,0,0,2,515.4,Mid-range
+iPhone 11,128,11,91,Like New,0,0,1,1,713.8,Premium
+iPhone 14,512,27,87,Like New,0,1,1,1,951.44,Flagship
+iPhone 14,128,13,89,Excellent,0,0,0,1,955.31,Flagship
+iPhone 13,256,1,99,Good,1,0,1,2,1074.23,Flagship
+iPhone 13,64,11,95,Poor,0,0,1,1,490.6,Mid-range
+iPhone 15,64,19,91,Poor,0,0,0,1,571.51,Mid-range
+iPhone 12,128,29,84,Fair,0,0,1,1,516.23,Mid-range
+iPhone 11,128,24,80,Like New,0,0,1,3,632.81,Premium
+iPhone 11,128,2,98,Fair,0,0,1,1,515.7,Mid-range
+iPhone 14,128,15,93,Good,0,0,1,1,924.43,Flagship
+iPhone 11,64,6,97,Like New,1,0,1,2,678.94,Premium
+iPhone 11,128,7,96,Excellent,0,0,1,1,696.64,Premium
+iPhone 11,64,1,99,Like New,0,0,1,3,633.47,Premium
+iPhone 14,128,16,89,Good,1,0,1,1,1015.31,Flagship
+iPhone 15,128,1,99,Like New,1,0,1,1,1640.6,Flagship
+iPhone 14,128,10,91,Good,1,0,1,1,1038.72,Flagship
+iPhone 12,128,4,97,Good,1,0,1,1,817.92,Premium
+iPhone 13,128,2,98,Excellent,0,0,1,3,875.5,Flagship
+iPhone 15,64,12,91,Excellent,0,0,1,1,1117.45,Flagship
+iPhone 11,128,11,93,Good,1,0,0,1,591.53,Mid-range
+iPhone 12,128,6,96,Good,0,0,1,1,710.78,Premium
+iPhone 15,64,14,93,Excellent,0,0,1,2,1151.22,Flagship
+iPhone 11,128,3,98,Poor,0,0,1,1,386.68,Budget
+iPhone 12,256,8,93,Like New,0,0,0,1,1012.63,Flagship
+iPhone 15,256,8,94,Good,1,0,0,3,1204.01,Flagship
+iPhone 11,256,13,94,Like New,0,0,0,2,786.35,Premium
+iPhone 11,256,1,99,Good,1,0,1,1,809.78,Premium
+iPhone 13,64,1,99,Fair,0,0,0,2,612.82,Premium
+iPhone 15,256,1,99,Good,0,0,1,1,1483.15,Flagship
+iPhone 14,512,7,95,Like New,1,0,1,1,1630.29,Flagship
+iPhone 12,128,2,98,Good,0,0,1,1,773.18,Premium
+iPhone 11,256,1,99,Good,0,0,1,1,741.85,Premium
+iPhone 11,128,4,98,Fair,1,0,0,1,523.65,Mid-range
+iPhone 14,256,24,86,Like New,0,0,0,3,1077.78,Flagship
+iPhone 11,64,24,81,Like New,0,0,1,1,600.07,Premium
+iPhone 11,128,3,97,Excellent,1,0,1,1,725.12,Premium
+iPhone 13,512,1,99,Poor,1,0,1,1,738.89,Premium
+iPhone 14,128,17,85,Excellent,0,0,1,1,999.54,Flagship
+iPhone 11,128,3,97,Excellent,0,0,1,2,727.48,Premium
+iPhone 11,512,3,98,Like New,1,0,1,1,1166.44,Flagship
+iPhone 12,256,26,79,Like New,0,0,1,2,937.76,Flagship
+iPhone 13,64,14,94,Like New,0,0,1,1,931.08,Flagship
+iPhone 11,128,14,88,Good,0,0,1,1,566.0,Mid-range
+iPhone 13,256,30,74,Fair,1,0,0,3,567.55,Mid-range
+iPhone 15,64,16,89,Good,1,0,1,1,993.18,Flagship
+iPhone 15,256,23,88,Fair,0,0,0,1,1000.68,Flagship
+iPhone 15,128,6,96,Excellent,0,0,1,2,1304.46,Flagship
+iPhone 13,512,10,91,Good,1,0,0,1,1073.59,Flagship
+iPhone 13,64,20,84,Good,1,0,1,2,671.1,Premium
+iPhone 14,128,1,99,Excellent,0,0,0,1,968.96,Flagship
+iPhone 14,256,5,97,Good,1,0,1,1,1146.69,Flagship
+iPhone 12,64,43,78,Like New,0,0,1,2,616.42,Premium
+iPhone 15,512,1,99,Excellent,0,0,1,3,1717.27,Flagship
+iPhone 12,64,14,87,Good,0,1,1,1,423.61,Mid-range
+iPhone 13,128,12,94,Excellent,1,0,1,1,908.08,Flagship
+iPhone 14,128,11,91,Like New,0,0,1,1,1166.08,Flagship
+iPhone 13,256,15,89,Good,1,0,0,1,907.87,Flagship
+iPhone 11,64,36,81,Excellent,0,0,1,2,521.08,Mid-range
+iPhone 14,256,1,99,Good,1,0,1,1,1217.88,Flagship
+iPhone 14,512,12,89,Good,1,0,1,1,1264.44,Flagship
+iPhone 15,512,5,97,Fair,0,0,1,1,1285.18,Flagship
+iPhone 11,128,9,94,Good,0,0,1,1,618.06,Premium
+iPhone 12,128,7,94,Good,0,0,1,1,699.39,Premium
+iPhone 14,128,3,97,Fair,0,0,1,1,853.79,Flagship
+iPhone 13,128,1,99,Excellent,0,0,1,1,901.08,Flagship
+iPhone 12,128,21,88,Good,0,0,1,1,660.53,Premium
+iPhone 12,64,1,99,Good,1,0,1,3,668.78,Premium
+iPhone 12,256,1,99,Like New,0,0,1,1,1122.3,Flagship
+iPhone 14,128,19,91,Good,0,0,0,1,896.75,Flagship
+iPhone 15,128,2,98,Excellent,0,0,0,1,1260.41,Flagship
+iPhone 15,256,12,93,Good,0,1,0,1,831.97,Premium
+iPhone 14,128,29,82,Good,1,1,1,1,546.58,Mid-range
+iPhone 13,128,1,99,Like New,1,0,1,1,1060.2,Flagship
+iPhone 15,256,2,98,Excellent,0,0,1,1,1569.67,Flagship
+iPhone 15,512,30,87,Excellent,0,0,1,2,1654.82,Flagship
+iPhone 14,256,37,80,Like New,1,0,1,2,1187.56,Flagship
+iPhone 12,256,60,68,Excellent,0,0,0,2,607.39,Premium
+iPhone 15,128,12,89,Good,1,0,1,1,1256.84,Flagship
+iPhone 11,512,19,85,Excellent,1,0,1,1,884.26,Flagship
+iPhone 12,64,25,86,Excellent,1,0,0,1,665.43,Premium
+iPhone 12,64,3,98,Like New,1,0,1,1,946.58,Flagship
+iPhone 11,128,1,99,Fair,0,1,1,2,326.31,Budget
+iPhone 14,128,20,87,Excellent,0,0,1,2,1006.61,Flagship
+iPhone 15,128,19,90,Poor,0,0,1,1,708.09,Premium
+iPhone 11,64,22,90,Good,0,0,0,3,434.01,Mid-range
+iPhone 12,256,1,99,Excellent,1,0,0,1,914.84,Flagship
+iPhone 11,512,16,87,Good,1,0,1,1,828.37,Premium
+iPhone 14,128,7,93,Fair,1,0,0,1,736.65,Premium
+iPhone 13,128,18,86,Excellent,1,0,1,1,902.09,Flagship
+iPhone 13,64,3,98,Excellent,0,0,0,1,839.8,Premium
+iPhone 15,128,12,89,Good,0,0,1,1,1144.71,Flagship
+iPhone 13,256,20,88,Like New,0,0,1,1,1118.02,Flagship
+iPhone 12,128,5,95,Excellent,0,0,0,1,740.12,Premium
+iPhone 11,256,60,65,Like New,1,0,1,1,703.47,Premium
+iPhone 14,64,21,85,Like New,1,0,1,1,1093.21,Flagship
+iPhone 13,64,1,99,Excellent,1,0,1,1,967.6,Flagship
+iPhone 11,64,15,92,Like New,1,0,1,2,633.26,Premium
+iPhone 13,512,1,99,Good,1,0,1,1,1215.38,Flagship
+iPhone 13,128,14,93,Good,0,0,0,1,709.25,Premium
+iPhone 11,256,4,98,Good,1,0,1,1,741.47,Premium
+iPhone 14,128,28,83,Good,1,0,1,1,868.75,Flagship
+iPhone 13,128,1,99,Fair,0,0,1,2,687.96,Premium
+iPhone 12,256,55,65,Like New,0,0,1,1,841.28,Premium
+iPhone 15,256,28,86,Fair,0,0,1,1,953.17,Flagship
+iPhone 13,128,3,98,Excellent,0,0,1,1,995.51,Flagship
+iPhone 14,64,1,99,Excellent,0,0,1,1,1031.3,Flagship
+iPhone 13,512,22,81,Like New,1,0,1,2,1216.76,Flagship
+iPhone 11,64,3,98,Good,0,1,1,1,374.24,Budget
+iPhone 15,128,16,90,Fair,1,0,1,1,972.72,Flagship
+iPhone 11,128,1,99,Like New,0,0,1,2,757.56,Premium
+iPhone 12,128,31,80,Good,0,0,1,2,652.64,Premium
+iPhone 15,128,1,99,Excellent,1,0,1,1,1382.38,Flagship
+iPhone 13,64,7,95,Good,1,1,1,1,497.14,Mid-range
+iPhone 11,256,27,82,Fair,0,0,1,1,536.1,Mid-range
+iPhone 14,128,32,85,Fair,0,0,1,1,679.53,Premium
+iPhone 13,64,13,91,Fair,1,1,1,2,368.32,Budget
+iPhone 14,256,1,99,Like New,0,0,0,2,1250.92,Flagship
+iPhone 11,128,1,99,Excellent,1,0,1,1,775.7,Premium
+iPhone 11,256,13,94,Fair,0,0,0,1,517.62,Mid-range
+iPhone 12,64,9,95,Good,1,0,1,2,684.88,Premium
+iPhone 14,256,4,97,Like New,0,0,0,1,1213.98,Flagship
+iPhone 14,128,8,93,Like New,0,0,1,1,1168.29,Flagship
+iPhone 14,256,7,96,Poor,0,0,0,2,671.41,Premium
+iPhone 12,64,20,86,Excellent,1,0,1,1,674.0,Premium
+iPhone 13,256,4,97,Poor,0,1,0,1,367.7,Budget
+iPhone 14,64,8,96,Excellent,0,0,1,1,960.53,Flagship
+iPhone 15,128,4,96,Good,1,0,0,1,1204.53,Flagship
+iPhone 15,512,2,98,Good,0,0,0,2,1431.21,Flagship
+iPhone 13,512,1,99,Excellent,0,0,1,1,1223.54,Flagship
+iPhone 13,256,1,99,Excellent,0,1,1,2,743.5,Premium
+iPhone 15,64,2,98,Poor,0,0,0,2,677.29,Premium
+iPhone 13,64,5,96,Fair,1,0,1,1,694.48,Premium
+iPhone 15,128,21,90,Good,0,0,0,1,1075.91,Flagship
+iPhone 15,64,7,95,Good,1,0,1,2,1109.34,Flagship
+iPhone 12,128,16,89,Good,0,0,1,1,694.58,Premium
+iPhone 15,128,5,97,Like New,0,0,1,1,1548.85,Flagship
+iPhone 13,128,5,95,Excellent,0,0,0,3,799.52,Premium
+iPhone 11,128,7,94,Fair,0,0,0,1,491.49,Mid-range
+iPhone 15,128,21,88,Fair,0,0,1,3,842.28,Premium
+iPhone 14,64,4,96,Good,1,0,1,1,879.98,Flagship
+iPhone 13,256,3,98,Good,0,0,1,1,1031.85,Flagship
+iPhone 13,256,12,91,Poor,0,1,1,1,361.78,Budget
+iPhone 15,256,27,87,Good,0,0,1,1,1296.31,Flagship
+iPhone 15,128,11,90,Good,0,0,1,1,1076.88,Flagship
+iPhone 14,64,9,92,Poor,0,0,0,1,522.45,Mid-range
+iPhone 12,64,1,99,Good,0,0,1,1,706.83,Premium
+iPhone 13,128,7,95,Excellent,0,0,0,1,850.71,Flagship
+iPhone 15,64,7,96,Excellent,1,0,1,1,1195.69,Flagship
+iPhone 15,128,50,79,Like New,0,0,1,1,1211.27,Flagship
+iPhone 12,256,41,80,Good,1,1,1,1,504.2,Mid-range
+iPhone 14,128,32,71,Like New,0,0,1,1,1000.13,Flagship
+iPhone 15,128,10,95,Excellent,1,0,1,1,1292.2,Flagship
+iPhone 14,128,8,95,Excellent,0,0,0,2,1014.2,Flagship
+iPhone 13,256,22,88,Excellent,0,0,0,1,939.3,Flagship
+iPhone 15,512,24,82,Excellent,0,0,0,1,1506.09,Flagship
+iPhone 12,64,2,98,Good,0,0,0,1,602.28,Premium
+iPhone 15,128,12,92,Good,1,0,1,1,1138.97,Flagship
+iPhone 13,512,17,86,Fair,0,0,1,1,845.03,Premium
+iPhone 11,128,18,91,Excellent,1,0,1,1,637.61,Premium
+iPhone 15,128,2,98,Good,0,0,0,1,1204.14,Flagship
+iPhone 11,64,20,88,Excellent,1,0,1,1,561.04,Mid-range
+iPhone 12,256,1,99,Like New,1,0,0,1,1054.65,Flagship
+iPhone 12,128,9,95,Excellent,0,0,1,1,857.12,Flagship
+iPhone 14,128,20,91,Fair,1,0,0,1,743.52,Premium
+iPhone 14,64,19,89,Good,1,0,1,3,825.35,Premium
+iPhone 12,128,6,95,Excellent,0,1,1,1,564.24,Mid-range
+iPhone 15,64,9,93,Like New,1,0,0,1,1325.16,Flagship
+iPhone 14,256,37,73,Good,1,0,1,1,978.27,Flagship
+iPhone 14,128,60,65,Excellent,1,0,1,2,837.43,Premium
+iPhone 14,64,16,90,Excellent,0,0,0,1,873.01,Flagship
+iPhone 15,512,11,94,Excellent,0,0,0,2,1673.46,Flagship
+iPhone 11,64,23,82,Excellent,0,0,1,1,576.78,Mid-range
+iPhone 14,64,2,98,Excellent,1,0,1,2,1058.06,Flagship
+iPhone 14,128,10,91,Excellent,1,0,1,1,1026.57,Flagship
+iPhone 12,64,24,88,Like New,0,0,1,2,772.25,Premium
+iPhone 11,256,2,98,Excellent,1,0,0,1,760.06,Premium
+iPhone 12,64,3,98,Excellent,1,0,1,2,835.33,Premium
+iPhone 11,256,37,79,Like New,0,0,1,1,712.01,Premium
+iPhone 15,64,20,84,Like New,1,0,1,1,1307.5,Flagship
+iPhone 13,128,1,99,Excellent,0,0,1,1,915.0,Flagship
+iPhone 15,128,7,96,Fair,0,0,1,1,946.94,Flagship
+iPhone 11,128,14,90,Poor,0,0,0,2,344.74,Budget
+iPhone 11,128,15,89,Excellent,1,0,0,1,637.23,Premium
+iPhone 15,64,4,97,Like New,0,0,1,1,1269.38,Flagship
+iPhone 11,64,6,97,Fair,1,1,1,2,285.36,Budget
+iPhone 12,64,28,82,Good,0,0,1,1,630.95,Premium
+iPhone 15,64,4,97,Excellent,1,0,1,1,1310.08,Flagship
+iPhone 14,64,2,98,Like New,1,0,1,1,1171.63,Flagship
+iPhone 14,512,36,80,Fair,0,0,1,1,967.81,Flagship
+iPhone 13,512,26,79,Good,0,0,1,1,915.65,Flagship
+iPhone 11,256,4,97,Fair,0,0,0,1,513.53,Mid-range
+iPhone 11,64,5,96,Good,0,0,1,1,595.93,Mid-range
+iPhone 13,128,7,96,Good,0,0,0,1,730.11,Premium
+iPhone 14,256,10,95,Fair,1,0,0,2,845.5,Premium
+iPhone 11,256,40,73,Good,0,0,1,1,611.3,Premium
+iPhone 14,64,7,95,Like New,0,0,0,1,1018.98,Flagship
+iPhone 14,64,10,92,Excellent,1,0,0,1,958.43,Flagship
+iPhone 13,128,7,96,Like New,0,0,1,1,1020.5,Flagship
+iPhone 15,256,21,89,Excellent,0,0,1,1,1357.88,Flagship
+iPhone 11,128,7,94,Excellent,0,0,0,2,643.28,Premium
+iPhone 13,64,1,99,Good,1,0,1,1,822.82,Premium
+iPhone 13,512,1,99,Fair,1,0,1,1,1079.45,Flagship
+iPhone 15,64,43,65,Like New,1,0,0,2,903.58,Flagship
+iPhone 14,128,2,98,Good,0,0,0,1,907.81,Flagship
+iPhone 12,256,36,78,Good,0,0,1,1,731.01,Premium
+iPhone 13,512,26,87,Fair,0,0,1,2,863.7,Flagship
+iPhone 14,128,8,95,Fair,1,0,1,1,865.97,Flagship
+iPhone 14,64,9,93,Good,0,0,0,1,836.74,Premium
+iPhone 14,64,4,97,Excellent,0,0,0,1,954.76,Flagship
+iPhone 12,64,2,98,Fair,0,0,1,1,593.9,Mid-range
+iPhone 13,64,4,98,Good,1,0,1,1,830.94,Premium
+iPhone 11,512,14,92,Like New,0,0,0,2,940.53,Flagship
+iPhone 11,256,13,89,Good,1,0,1,1,712.62,Premium
+iPhone 11,128,1,99,Fair,1,0,1,1,517.58,Mid-range
+iPhone 12,128,29,82,Good,1,0,1,2,675.1,Premium
+iPhone 13,256,6,95,Excellent,1,0,1,1,1077.18,Flagship
+iPhone 11,512,25,87,Like New,1,0,0,1,859.58,Flagship
+iPhone 15,64,14,87,Good,0,0,1,2,1007.52,Flagship
+iPhone 12,64,12,89,Good,1,0,1,1,703.48,Premium
+iPhone 12,64,21,82,Fair,0,0,1,2,475.81,Mid-range
+iPhone 14,64,22,82,Good,0,0,1,2,709.63,Premium
+iPhone 14,64,3,97,Good,0,0,1,1,896.92,Flagship
+iPhone 11,128,1,99,Excellent,0,0,1,1,734.38,Premium
+iPhone 11,256,6,97,Poor,0,0,1,1,449.28,Mid-range
+iPhone 14,64,5,97,Fair,1,1,1,1,509.68,Mid-range
+iPhone 14,256,1,99,Fair,0,0,1,1,1005.07,Flagship
+iPhone 12,128,7,93,Excellent,1,0,1,2,877.72,Flagship
+iPhone 13,256,4,97,Good,0,0,1,1,931.21,Flagship
+iPhone 12,256,1,99,Poor,0,0,1,1,599.6,Mid-range
+iPhone 13,128,1,99,Excellent,1,0,1,1,1007.9,Flagship
+iPhone 14,128,23,79,Like New,0,0,1,1,1075.66,Flagship
+iPhone 11,64,35,71,Like New,0,0,1,1,539.85,Mid-range
+iPhone 12,64,19,91,Fair,1,0,1,1,532.61,Mid-range
+iPhone 15,64,24,83,Excellent,1,1,1,1,685.73,Premium
+iPhone 14,128,41,79,Poor,1,0,1,3,487.94,Mid-range
+iPhone 12,128,13,93,Good,0,0,1,1,735.73,Premium
+iPhone 13,64,6,96,Like New,1,0,0,3,812.63,Premium
+iPhone 15,256,7,95,Excellent,0,1,1,1,967.4,Flagship
+iPhone 14,128,5,97,Fair,1,0,0,1,833.57,Premium
+iPhone 12,64,37,80,Excellent,1,0,0,2,627.55,Premium
+iPhone 11,128,10,94,Good,0,0,1,2,578.91,Mid-range
+iPhone 13,64,3,97,Good,0,0,1,1,814.82,Premium
+iPhone 13,64,2,98,Excellent,1,0,1,2,880.5,Flagship
+iPhone 12,128,4,97,Good,1,0,1,1,827.87,Premium
+iPhone 15,64,9,94,Excellent,1,0,1,2,1193.72,Flagship
+iPhone 15,512,1,99,Like New,0,0,0,1,1882.97,Flagship
+iPhone 13,128,18,89,Good,0,0,1,1,744.46,Premium
+iPhone 15,128,4,96,Good,0,0,1,2,1211.72,Flagship
+iPhone 11,128,1,99,Fair,0,0,0,1,488.26,Mid-range
+iPhone 11,64,4,97,Good,0,0,1,1,587.9,Mid-range
+iPhone 15,128,28,83,Excellent,1,1,1,1,786.08,Premium
+iPhone 13,128,16,90,Fair,1,0,0,1,633.6,Premium
+iPhone 12,64,17,92,Like New,1,0,1,1,803.15,Premium
+iPhone 11,256,47,70,Good,0,0,1,1,570.9,Mid-range
+iPhone 13,128,3,98,Good,0,0,1,3,854.86,Flagship
+iPhone 12,128,2,98,Excellent,0,0,1,1,886.33,Flagship
+iPhone 14,128,22,89,Good,0,0,1,1,901.35,Flagship
+iPhone 12,64,1,99,Excellent,0,0,0,1,739.76,Premium
+iPhone 15,128,7,94,Good,0,0,0,1,1067.3,Flagship
+iPhone 15,512,25,81,Good,0,0,0,1,1229.6,Flagship
+iPhone 11,64,11,90,Fair,0,0,0,1,413.42,Mid-range
+iPhone 15,512,2,98,Good,1,0,0,1,1609.12,Flagship
+iPhone 14,128,13,92,Good,0,0,1,2,852.91,Flagship
+iPhone 13,64,1,99,Excellent,0,1,1,1,594.86,Mid-range
+iPhone 14,128,7,93,Excellent,1,0,1,1,1165.79,Flagship
+iPhone 12,128,1,99,Excellent,1,0,1,2,913.82,Flagship
+iPhone 11,128,6,96,Excellent,0,0,1,1,719.6,Premium
+iPhone 12,128,7,95,Poor,1,0,1,2,460.14,Mid-range
+iPhone 15,256,3,97,Excellent,0,0,1,1,1471.28,Flagship
+iPhone 11,256,1,99,Poor,1,0,1,1,521.67,Mid-range
+iPhone 15,64,11,93,Fair,0,0,0,2,791.46,Premium
+iPhone 11,128,5,97,Good,0,0,0,1,550.86,Mid-range
+iPhone 14,64,1,99,Excellent,0,0,1,1,1069.16,Flagship
+iPhone 13,128,31,75,Fair,1,0,1,2,605.96,Premium
+iPhone 14,64,17,87,Excellent,1,1,1,1,622.21,Premium
+iPhone 11,64,46,65,Excellent,0,0,1,1,489.17,Mid-range
+iPhone 11,64,4,96,Good,0,0,1,1,561.8,Mid-range
+iPhone 11,128,1,99,Like New,0,0,0,1,701.31,Premium
+iPhone 14,64,1,99,Excellent,0,0,0,1,869.27,Flagship
+iPhone 14,64,1,99,Fair,0,0,1,2,723.24,Premium
+iPhone 12,64,2,98,Excellent,0,0,1,1,780.05,Premium
+iPhone 12,128,9,93,Excellent,1,0,1,1,917.9,Flagship
+iPhone 12,512,19,84,Good,1,0,1,1,974.92,Flagship
+iPhone 14,128,42,70,Good,0,0,1,1,774.76,Premium
+iPhone 11,128,23,89,Like New,0,0,1,1,688.66,Premium
+iPhone 14,64,34,73,Like New,1,0,1,1,963.82,Flagship
+iPhone 14,128,9,96,Excellent,0,0,1,3,1027.82,Flagship
+iPhone 13,64,33,86,Excellent,1,0,0,1,737.38,Premium
+iPhone 11,128,51,65,Like New,0,0,1,2,582.76,Mid-range
+iPhone 15,512,1,99,Excellent,0,0,1,1,1892.02,Flagship
+iPhone 11,256,8,93,Good,0,0,1,2,678.2,Premium
+iPhone 11,128,18,91,Excellent,0,0,1,2,652.32,Premium
+iPhone 13,256,38,69,Excellent,1,0,1,1,891.58,Flagship
+iPhone 13,64,33,86,Good,0,0,1,1,673.58,Premium
+iPhone 14,256,3,98,Fair,1,0,0,1,923.62,Flagship
+iPhone 11,64,4,97,Excellent,0,0,1,1,615.13,Premium
+iPhone 11,128,14,91,Excellent,1,1,1,1,459.88,Mid-range
+iPhone 13,64,19,92,Good,0,0,1,2,690.16,Premium
+iPhone 11,128,60,69,Excellent,0,1,1,1,340.69,Budget
+iPhone 12,64,34,71,Good,1,0,0,2,542.05,Mid-range
+iPhone 15,256,3,98,Fair,0,0,1,1,1216.27,Flagship
+iPhone 11,128,23,81,Good,0,1,1,1,351.68,Budget
+iPhone 11,128,2,98,Good,1,1,0,1,406.71,Mid-range
+iPhone 12,128,8,95,Good,0,0,0,2,636.47,Premium
+iPhone 11,64,1,99,Excellent,1,0,0,3,600.29,Premium
+iPhone 13,256,12,93,Like New,0,0,0,1,1102.51,Flagship
+iPhone 15,128,52,70,Fair,0,0,0,1,677.45,Premium
+iPhone 11,256,4,97,Good,0,0,1,1,736.6,Premium
+iPhone 12,64,4,97,Good,0,0,0,1,657.09,Premium
+iPhone 12,128,1,99,Good,0,0,0,1,679.58,Premium
+iPhone 12,256,58,76,Excellent,1,1,1,2,460.75,Mid-range
+iPhone 13,64,4,97,Good,0,0,1,3,761.19,Premium
+iPhone 12,64,8,95,Good,0,0,0,1,629.82,Premium
+iPhone 12,128,22,84,Like New,0,0,1,3,806.89,Premium
+iPhone 14,128,2,98,Poor,1,0,1,3,668.53,Premium
+iPhone 14,64,4,96,Excellent,1,0,1,1,961.08,Flagship
+iPhone 13,64,33,81,Like New,1,0,1,1,841.97,Premium
+iPhone 12,128,1,99,Good,0,0,1,2,800.66,Premium
+iPhone 12,128,3,98,Like New,0,0,1,1,901.56,Flagship
+iPhone 11,64,7,95,Like New,1,0,1,1,756.97,Premium
+iPhone 12,256,3,98,Good,0,0,1,2,850.46,Flagship
+iPhone 11,64,21,87,Fair,0,0,0,3,383.78,Budget
+iPhone 11,64,8,95,Good,0,0,0,1,487.21,Mid-range
+iPhone 14,512,9,95,Good,0,0,0,1,1156.94,Flagship
+iPhone 11,64,1,99,Fair,1,0,1,1,517.59,Mid-range
+iPhone 15,128,1,99,Good,0,0,1,1,1191.32,Flagship
+iPhone 13,64,50,76,Good,0,0,1,2,604.08,Premium
+iPhone 15,64,4,98,Excellent,1,0,1,1,1240.0,Flagship
+iPhone 13,128,5,96,Excellent,1,0,1,2,911.92,Flagship
+iPhone 15,512,15,86,Excellent,0,0,1,1,1741.64,Flagship
+iPhone 12,256,26,76,Good,0,0,1,1,786.71,Premium
+iPhone 12,128,4,96,Good,1,0,1,1,756.6,Premium
+iPhone 15,128,1,99,Good,0,0,1,1,1152.31,Flagship
+iPhone 12,128,25,81,Good,0,0,1,1,700.33,Premium
+iPhone 11,64,16,87,Good,1,0,1,2,535.37,Mid-range
+iPhone 12,64,1,99,Excellent,0,0,1,1,774.54,Premium
+iPhone 13,256,3,98,Good,1,0,0,2,946.1,Flagship
+iPhone 11,128,5,96,Excellent,0,0,1,1,713.44,Premium
+iPhone 13,256,7,95,Excellent,0,1,0,1,666.63,Premium
+iPhone 12,64,12,92,Good,1,0,1,1,694.07,Premium
+iPhone 14,64,5,97,Excellent,0,0,1,1,991.68,Flagship
+iPhone 13,128,12,90,Good,1,0,1,3,748.16,Premium
+iPhone 13,64,39,74,Like New,0,0,1,1,730.66,Premium
+iPhone 12,256,4,97,Like New,0,0,0,1,1044.25,Flagship
+iPhone 11,128,31,87,Excellent,0,0,1,1,645.48,Premium
+iPhone 14,128,7,96,Like New,0,0,1,1,1192.82,Flagship
+iPhone 15,64,41,76,Good,0,0,0,1,787.61,Premium
+iPhone 15,256,4,96,Excellent,0,0,1,2,1587.05,Flagship
+iPhone 13,128,4,97,Like New,0,0,0,1,931.23,Flagship
+iPhone 12,128,13,92,Good,0,0,1,2,720.56,Premium
+iPhone 14,64,11,90,Good,0,0,1,2,850.68,Flagship
+iPhone 12,512,6,96,Good,0,0,1,1,1019.86,Flagship
+iPhone 12,256,25,81,Excellent,0,0,1,1,817.29,Premium
+iPhone 11,128,8,95,Excellent,1,0,0,1,683.9,Premium
+iPhone 14,64,4,97,Like New,1,0,1,1,1140.25,Flagship
+iPhone 11,256,5,95,Poor,1,0,0,2,407.23,Mid-range
+iPhone 14,256,2,99,Poor,1,0,1,1,816.69,Premium
+iPhone 12,256,1,99,Good,0,0,0,1,807.29,Premium
+iPhone 11,64,1,99,Excellent,1,0,0,1,614.21,Premium
+iPhone 14,256,10,91,Excellent,1,0,1,2,1287.4,Flagship
+iPhone 15,256,9,95,Fair,1,0,1,1,1161.87,Flagship
+iPhone 13,64,24,88,Good,1,0,1,1,700.29,Premium
+iPhone 11,128,2,98,Good,0,1,1,1,395.33,Budget
+iPhone 13,64,14,93,Like New,1,0,1,2,850.47,Flagship
+iPhone 13,64,1,99,Excellent,0,0,0,1,852.8,Flagship
+iPhone 13,128,15,89,Good,0,0,1,1,775.34,Premium
+iPhone 13,128,3,97,Good,1,0,1,1,897.16,Flagship
+iPhone 13,512,60,73,Good,1,0,1,1,934.12,Flagship
+iPhone 13,64,4,96,Excellent,1,0,0,1,783.71,Premium
+iPhone 13,512,1,99,Good,1,0,0,1,1092.4,Flagship
+iPhone 15,64,45,69,Excellent,1,0,1,2,888.12,Flagship
+iPhone 11,256,10,93,Fair,1,0,1,3,580.05,Mid-range
+iPhone 15,128,13,89,Good,0,0,1,2,1110.31,Flagship
+iPhone 12,128,1,99,Good,0,0,1,1,811.57,Premium
+iPhone 12,64,13,90,Good,0,0,1,1,606.4,Premium
+iPhone 14,64,8,94,Good,1,0,0,1,805.92,Premium
+iPhone 15,64,27,87,Excellent,1,0,1,1,1085.82,Flagship
+iPhone 13,512,22,83,Good,0,0,1,1,1032.92,Flagship
+iPhone 15,256,3,98,Excellent,1,0,0,1,1435.69,Flagship
+iPhone 14,128,4,96,Excellent,1,1,0,1,723.05,Premium
+iPhone 12,256,3,98,Poor,1,0,1,3,527.84,Mid-range
+iPhone 14,256,9,96,Good,1,0,0,2,1092.41,Flagship
+iPhone 13,512,3,97,Fair,0,0,1,2,964.25,Flagship
+iPhone 13,64,7,94,Excellent,1,0,0,2,772.73,Premium
+iPhone 12,512,1,99,Fair,1,0,1,2,815.48,Premium
+iPhone 12,512,18,88,Excellent,0,0,0,1,945.2,Flagship
+iPhone 14,64,11,94,Excellent,1,0,1,1,1048.34,Flagship
+iPhone 13,128,4,97,Good,1,0,1,1,947.24,Flagship
+iPhone 13,256,15,86,Fair,1,0,1,1,811.85,Premium
+iPhone 14,64,31,87,Like New,1,0,1,1,940.56,Flagship
+iPhone 14,64,8,93,Poor,1,1,1,1,394.13,Budget
+iPhone 14,64,13,91,Fair,0,0,1,1,730.63,Premium
+iPhone 11,64,9,92,Fair,0,0,1,2,409.74,Mid-range
+iPhone 12,64,12,89,Fair,0,0,1,2,534.54,Mid-range
+iPhone 15,128,3,98,Good,1,0,1,3,1279.23,Flagship
+iPhone 12,64,10,93,Good,1,0,0,1,629.11,Premium
+iPhone 11,128,8,94,Excellent,1,0,1,1,737.84,Premium
+iPhone 13,128,44,69,Poor,1,0,1,1,435.28,Mid-range
+iPhone 13,64,21,86,Good,0,0,1,1,680.57,Premium
+iPhone 11,64,23,86,Like New,0,0,0,1,587.28,Mid-range
+iPhone 13,64,17,86,Good,0,0,0,1,627.9,Premium
+iPhone 14,128,4,97,Good,0,0,1,1,925.64,Flagship
+iPhone 11,128,5,95,Like New,1,0,1,1,837.96,Premium
+iPhone 15,512,2,98,Excellent,1,0,0,2,1693.84,Flagship
+iPhone 11,64,9,96,Excellent,0,0,1,2,602.71,Premium
+iPhone 13,512,14,94,Excellent,0,0,1,1,1308.28,Flagship
+iPhone 12,64,14,90,Fair,1,0,1,1,579.77,Mid-range
+iPhone 13,256,5,96,Excellent,0,0,0,1,993.33,Flagship
+iPhone 11,64,33,70,Fair,1,0,0,1,338.41,Budget
+iPhone 15,128,37,79,Good,1,0,1,1,1018.2,Flagship
+iPhone 13,64,14,91,Good,0,0,1,1,715.48,Premium
+iPhone 13,128,15,93,Good,0,0,1,1,784.34,Premium
+iPhone 15,128,6,95,Excellent,0,0,0,1,1306.22,Flagship
+iPhone 11,128,24,85,Poor,0,0,1,1,363.56,Budget
+iPhone 14,128,3,97,Good,1,0,1,1,982.75,Flagship
+iPhone 15,128,1,99,Excellent,1,0,1,2,1425.66,Flagship
+iPhone 12,64,13,94,Excellent,1,0,1,1,807.11,Premium
+iPhone 15,64,8,96,Excellent,1,0,1,1,1185.14,Flagship
+iPhone 14,64,40,65,Good,0,0,1,1,642.39,Premium
+iPhone 11,256,12,92,Good,0,0,1,1,641.34,Premium
+iPhone 11,256,14,93,Excellent,1,0,1,1,850.46,Flagship
+iPhone 11,64,11,93,Fair,0,0,1,1,437.62,Mid-range
+iPhone 14,256,9,95,Good,0,0,0,1,1087.01,Flagship
+iPhone 13,128,1,99,Excellent,0,0,1,1,901.6,Flagship
+iPhone 13,128,3,97,Good,0,0,0,2,737.03,Premium
+iPhone 12,128,2,98,Fair,0,0,0,1,570.24,Mid-range
+iPhone 12,128,16,91,Good,1,0,0,1,643.81,Premium
+iPhone 14,64,60,65,Excellent,1,0,1,1,787.37,Premium
+iPhone 12,256,1,99,Excellent,0,0,0,1,958.8,Flagship
+iPhone 11,128,1,99,Excellent,0,0,1,2,667.56,Premium
+iPhone 13,128,24,86,Fair,0,1,1,1,412.14,Mid-range
+iPhone 15,128,23,84,Good,0,0,0,1,994.58,Flagship
+iPhone 12,512,14,90,Excellent,0,0,1,2,1007.51,Flagship
+iPhone 11,128,59,73,Good,1,0,0,1,430.23,Mid-range
+iPhone 11,128,4,96,Excellent,1,0,0,1,707.45,Premium
+iPhone 14,512,7,94,Fair,0,0,1,2,1049.71,Flagship
+iPhone 14,64,1,99,Like New,0,0,1,2,1114.0,Flagship
+iPhone 15,64,7,94,Good,0,1,1,1,737.03,Premium
+iPhone 11,512,5,96,Like New,1,0,0,1,1006.35,Flagship
+iPhone 13,64,37,78,Good,1,0,0,2,629.35,Premium
+iPhone 12,128,1,99,Fair,0,0,1,2,623.15,Premium
+iPhone 11,64,1,99,Excellent,1,0,1,1,677.69,Premium
+iPhone 12,128,1,99,Good,1,0,1,1,854.33,Flagship
+iPhone 11,256,15,89,Excellent,0,0,1,2,716.04,Premium
+iPhone 13,64,1,99,Fair,1,0,1,2,681.28,Premium
+iPhone 11,64,4,96,Fair,0,0,1,2,422.92,Mid-range
+iPhone 12,256,17,87,Excellent,0,1,0,1,535.32,Mid-range
+iPhone 15,64,9,92,Excellent,1,0,0,1,1200.32,Flagship
+iPhone 11,512,22,87,Excellent,1,0,1,1,943.26,Flagship
+iPhone 12,64,49,79,Excellent,1,1,0,1,388.13,Budget
+iPhone 11,64,1,99,Fair,0,0,1,1,500.85,Mid-range
+iPhone 12,64,2,98,Poor,0,0,0,2,380.42,Budget
+iPhone 13,256,1,99,Good,0,0,1,1,995.04,Flagship
+iPhone 12,256,7,97,Fair,0,0,1,1,751.91,Premium
+iPhone 12,256,21,87,Excellent,0,0,1,1,838.28,Premium
+iPhone 11,512,7,95,Fair,1,0,1,1,755.16,Premium
+iPhone 11,256,4,96,Fair,0,0,1,1,562.41,Mid-range
+iPhone 15,256,36,80,Good,0,0,0,1,1016.16,Flagship
+iPhone 11,512,11,91,Good,1,0,1,1,806.64,Premium
+iPhone 13,64,16,90,Good,0,1,1,1,450.25,Mid-range
+iPhone 12,256,20,91,Poor,0,0,0,1,467.98,Mid-range
+iPhone 13,256,3,98,Good,0,0,1,1,1013.49,Flagship
+iPhone 13,256,12,93,Like New,1,0,0,1,1182.52,Flagship
+iPhone 11,128,27,79,Good,1,0,0,2,531.81,Mid-range
+iPhone 11,128,1,99,Like New,0,0,1,1,830.79,Premium
